@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "aipubquiz",
+  "version": "1.0.0",
+  "description": "Make, edit and host pub quizzes from your chat.",
+  "author": {
+    "name": "AI Pubquiz",
+    "email": "support@aipubquiz.com",
+    "url": "https://www.aipubquiz.com"
+  },
+  "homepage": "https://www.aipubquiz.com/assistants",
+  "keywords": ["quiz", "pub quiz", "trivia", "events", "entertainment"]
+}
